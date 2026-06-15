@@ -8,6 +8,7 @@ This project is early, so entries should stay factual and short: what changed, w
 
 ### Added
 
+- Added a confirmed 2.5D Object Index desktop design direction.
 - Added the first public devlog entry for the initial repository setup.
 - Initialized root repository documentation for Project Escape.
 - Added roadmap, architecture notes, devlog template, and demo script.

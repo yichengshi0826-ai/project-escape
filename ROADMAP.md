@@ -15,7 +15,9 @@ Status: in progress
 
 Goal: make the personal site understandable, navigable, and demo-ready.
 
+- Lock the 2.5D Object Index desktop direction.
 - Stabilize the current homepage concept.
+- Add tactile object hover, focus, and channel-opening interactions.
 - Make core interactions reliable on desktop and mobile.
 - Add enough real content to explain who I am, what I am building, and how I work.
 - Write a short demo path for reviewers.
@@ -53,4 +55,3 @@ Goal: make the project easy to review in an interview setting.
 - Use `docs/devlog-template.md` for weekly or milestone notes.
 - Keep `docs/demo-script.md` aligned with what can actually be shown.
 - Use issues or roadmap notes for future work rather than overbuilding early.
-
