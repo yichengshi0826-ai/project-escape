@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+prototype/node_modules/
+.npm-cache/
+prototype/.npm-cache/
+
+# Build outputs
+dist/
+build/
+prototype/dist/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local editor state
+.idea/
+.vscode/
+
+# Prototype QA artifacts
+prototype/qa-*.png
+prototype/qa-*.json
+prototype/qa-normalized/
+prototype/public/qa/
+prototype/public/qa-comparison*.html
+
+# Large local concept explorations
+prototype/public/concepts/*.png
