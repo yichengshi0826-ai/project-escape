@@ -37,6 +37,7 @@ This is an early-stage repository setup.
 ├── AGENTS.md
 ├── docs/
 │   ├── architecture.md
+│   ├── devlogs/
 │   ├── devlog-template.md
 │   └── demo-script.md
 ├── prototype/
@@ -52,6 +53,12 @@ This is an early-stage repository setup.
 - Record meaningful product and technical decisions as they happen.
 - Use AI tools as engineering support, not as a replacement for understanding the code.
 - Prefer working demos, screenshots, notes, and changelog entries over vague claims.
+
+## Development Log
+
+Milestone notes live in `docs/devlogs/`.
+
+- [2026-06-15: Initial Repository Setup](docs/devlogs/2026-06-15-initial-repository-setup.md)
 
 ## Planned Outcomes
 
@@ -73,4 +80,3 @@ npm run dev
 ```
 
 More setup details will be added as the architecture stabilizes.
-
