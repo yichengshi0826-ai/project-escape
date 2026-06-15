@@ -33,6 +33,7 @@ Near-term architecture preference:
 - keep the prototype focused before introducing routing, data layers, or a larger app framework
 - move repeated UI patterns into components only when repetition becomes real
 - keep content easy to update while the site direction is changing
+- implement the homepage first as a 2.5D archive desktop using the current visual system before considering full 3D
 
 ### Game Prototype
 
@@ -72,8 +73,8 @@ AI tools should not be used to:
 ## Future Decisions To Record
 
 - final personal-site app structure
+- whether Stage 1 homepage motion needs GSAP, React Three Fiber, or simpler CSS timelines
 - selected game idea and core loop
 - game runtime or rendering stack
 - deployment target
 - demo and release format
-

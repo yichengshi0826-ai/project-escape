@@ -37,6 +37,7 @@ This is an early-stage repository setup.
 ├── AGENTS.md
 ├── docs/
 │   ├── architecture.md
+│   ├── design-direction.md
 │   ├── devlogs/
 │   ├── devlog-template.md
 │   └── demo-script.md
@@ -59,6 +60,12 @@ This is an early-stage repository setup.
 Milestone notes live in `docs/devlogs/`.
 
 - [2026-06-15: Initial Repository Setup](docs/devlogs/2026-06-15-initial-repository-setup.md)
+
+## Design Direction
+
+The personal site direction is a 2.5D Object Index desktop: a high-fashion archive worktable with physical channel objects, subtle spatial motion, and in-place archive layers.
+
+- [Design Direction](docs/design-direction.md)
 
 ## Planned Outcomes
 
