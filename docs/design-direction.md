@@ -44,6 +44,9 @@ Useful for:
 - strong worldbuilding
 - each section feeling like part of one visual universe
 - materials carrying the brand personality
+- React Three Fiber scene organization
+- Blender/Krita-driven asset pipeline
+- scroll-driven camera paths and lightweight global state
 
 Do not copy:
 
@@ -101,6 +104,49 @@ Target motion feel:
 
 Use motion to create attention and depth. Do not animate everything at once.
 
+## Technical Reference Notes
+
+These notes record current learning targets and should guide future implementation experiments.
+
+### Music Channel: Snokke-like 3D Space
+
+The Music channel is the first candidate for a richer 3D room or object-space inspired by Snokke's Interactive Workspace.
+
+Relevant techniques to study or adapt:
+
+- Three.js as the main 3D runtime
+- Blender-made GLB room and object assets
+- baked textures, screen textures, environment maps, and UI textures
+- raycaster-based hover and click detection for 3D objects
+- active-object classes or equivalent object modules for albums, posters, devices, controls, and props
+- camera modes for room view, object focus, and close inspection
+- Theatre.js or GSAP for authored intro and camera transitions
+- Tweakpane or a similar debug panel while tuning camera, light, and interaction values
+- audio feedback and music metadata without bundling copyrighted music files
+- optional physics only if the Music space later needs draggable or playful objects
+
+The goal is not to clone Snokke's room. The useful pattern is a compact 3D space where objects feel operable and personal.
+
+### Other Channels: Aimee-style Asset Pipeline
+
+Future channel worlds may use techniques from Aimee's Papercraft World when the site needs stronger handcrafted scene identity.
+
+Relevant techniques to study or adapt:
+
+- React, Vite, Three.js, React Three Fiber, and Drei
+- GSAP and ScrollTrigger for timeline and scroll-linked motion
+- Lenis for smooth or controlled scroll
+- Zustand for camera, loading, panel, and interaction state
+- Blender for scene modeling and staging
+- Krita or similar tools for custom texture and material artwork
+- gltfjsx to convert GLB assets into React components
+- KTX2/Basis and WebP for compressed texture delivery
+- CatmullRomCurve3 camera paths for guided scene movement
+- Suspense and a dedicated loading screen for heavy assets
+- separate desktop and mobile camera/responsive behavior
+
+The goal is not to copy the papercraft visual style. The useful pattern is a coherent asset pipeline where every module feels like part of one authored world.
+
 ## Implementation Ladder
 
 ### Stage 1: 2.5D Desktop
@@ -122,7 +168,7 @@ Goal: let each object open into a small themed archive surface.
 
 Examples:
 
-- AI: absent dossier, signal waveform, experiment notes
+- AI: method archive, prompt/constraint/output/review evidence, evaluation atelier
 - Fashion: obscured garment archive, tags, material notes
 - Music: tape scraps, star field fragments, playlist insert
 - Game: handheld hardware, save-file language, memory cards
@@ -159,4 +205,3 @@ Build the Stage 1 homepage interaction:
 3. Add click-to-open channel layers.
 4. Verify desktop and mobile usability.
 5. Record the iteration in a devlog.
-

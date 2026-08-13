@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QA Comparison</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: #080808;
+        color: #f5f2ea;
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+      }
+
+      main {
+        display: grid;
+        gap: 18px;
+        padding: 20px;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+        align-items: start;
+      }
+
+      figure {
+        margin: 0;
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        background: #111;
+      }
+
+      figcaption {
+        padding: 10px 12px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+        font-size: 12px;
+        text-transform: uppercase;
+      }
+
+      img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div>Object Index Atelier: source vs Phase 1 implementation</div>
+      <section class="grid">
+        <figure>
+          <figcaption>Source visual target</figcaption>
+          <img src="/qa/source-aspect.png" alt="Source visual target" />
+        </figure>
+        <figure>
+          <figcaption>Implementation screenshot</figcaption>
+          <img src="/qa/implementation-aspect.png" alt="Implementation screenshot" />
+        </figure>
+      </section>
+    </main>
+  </body>
+</html>

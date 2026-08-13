@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Object Index QA v5</title>
+    <style>
+      :root {
+        color: #f5f2ea;
+        background: #080808;
+        font-family:
+          "SFMono-Regular",
+          Consolas,
+          "Liberation Mono",
+          monospace;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 18px;
+        background: #080808;
+      }
+
+      .comparison,
+      .references {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+      }
+
+      .references,
+      .states {
+        margin-top: 18px;
+      }
+
+      .states {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+      }
+
+      .panel {
+        min-width: 0;
+      }
+
+      .panel h1 {
+        margin: 0 0 10px;
+        color: rgba(245, 242, 234, 0.75);
+        font-size: 12px;
+        font-weight: 400;
+        letter-spacing: 0;
+        text-transform: uppercase;
+      }
+
+      img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border: 1px solid rgba(245, 242, 234, 0.24);
+        background: #111;
+      }
+
+      .reference-img {
+        max-height: 520px;
+        object-fit: contain;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="comparison" aria-label="Source and implementation comparison">
+        <div class="panel">
+          <h1>Source visual / object-index-atelier-v5.png</h1>
+          <img src="/qa/source-v5.png" alt="Source visual v5" />
+        </div>
+        <div class="panel">
+          <h1>Implementation / 1491 x 1055 browser capture</h1>
+          <img src="/qa/implementation-v5-1491.png" alt="Implementation capture v5" />
+        </div>
+      </section>
+
+      <section class="references" aria-label="User reference images">
+        <div class="panel">
+          <h1>Reference / Joy Division waveform direction</h1>
+          <img class="reference-img" src="/qa/reference-joy-division-waveform.png" alt="Joy Division waveform reference" />
+        </div>
+        <div class="panel">
+          <h1>Reference / Pink Tape palette and flag motif</h1>
+          <img class="reference-img" src="/qa/reference-pink-tape-cover.png" alt="Pink Tape cover reference" />
+        </div>
+      </section>
+
+      <section class="states" aria-label="Interaction evidence">
+        <div class="panel">
+          <h1>Interaction evidence / AI channel open</h1>
+          <img src="/qa/ai-open-v5.png" alt="AI channel open state" />
+        </div>
+        <div class="panel">
+          <h1>Interaction evidence / MUSIC channel open</h1>
+          <img src="/qa/music-open-v5.png" alt="Music channel open state" />
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Editorial Object Theatre Parallel Prototype</title>
+    <link rel="stylesheet" href="./suspended-index-mobile-v3-editorial-theatre.css" />
+  </head>
+  <body>
+    <main class="theatre-shell" data-active="none" data-open="false">
+      <div class="opening-veil" aria-hidden="true">
+        <span>Project Escape</span>
+        <strong>Object Index Atelier</strong>
+      </div>
+
+      <div class="ambient-space" aria-hidden="true">
+        <div class="ambient-image"></div>
+        <div class="ambient-floor"></div>
+        <div class="spotlight spotlight-left"></div>
+        <div class="spotlight spotlight-center"></div>
+        <div class="spotlight spotlight-right"></div>
+      </div>
+
+      <header class="site-mark" aria-label="Project Escape editorial prototype">
+        <p>Project Escape</p>
+        <h1>Object Index Atelier</h1>
+      </header>
+
+      <nav class="section-nav" aria-label="Archive sections">
+        <button class="nav-button" data-channel-trigger="fashion" type="button">Fashion</button>
+        <button class="nav-button" data-channel-trigger="ai" type="button">AI</button>
+        <button class="nav-button" data-channel-trigger="philosophy" type="button">Philosophy</button>
+        <button class="nav-button" data-channel-trigger="music" type="button">Music</button>
+        <button class="nav-button" data-channel-trigger="game" type="button">Game</button>
+        <button class="nav-button" data-channel-trigger="profile" type="button">Profile</button>
+      </nav>
+
+      <section class="object-theatre" aria-label="Editorial object theatre">
+        <div class="scene-frame" aria-hidden="true"></div>
+
+        <button
+          aria-label="Open Fashion archive"
+          class="specimen specimen-fashion"
+          data-channel-trigger="fashion"
+          style="--x: 28%; --y: 41%; --w: 24%; --h: 43%; --depth: 1.22; --bg-size: 400% 238.1%; --bg-position: 24.7% 24.1%;"
+          type="button"
+        >
+          <span class="specimen-image"></span>
+          <span class="specimen-label">Fashion</span>
+        </button>
+
+        <button
+          aria-label="Open AI archive"
+          class="specimen specimen-ai"
+          data-channel-trigger="ai"
+          style="--x: 51%; --y: 35%; --w: 18%; --h: 42%; --depth: 0.82; --bg-size: 526.3% 238.1%; --bg-position: 56.2% 12.1%;"
+          type="button"
+        >
+          <span class="specimen-image"></span>
+          <span class="specimen-label">AI</span>
+        </button>
+
+        <button
+          aria-label="Open Philosophy archive"
+          class="specimen specimen-philosophy"
+          data-channel-trigger="philosophy"
+          style="--x: 72%; --y: 39%; --w: 19%; --h: 42%; --depth: 0.92; --bg-size: 526.3% 250%; --bg-position: 84.6% 20%;"
+          type="button"
+        >
+          <span class="specimen-image"></span>
+          <span class="specimen-label">Philosophy</span>
+        </button>
+
+        <button
+          aria-label="Open Music archive"
+          class="specimen specimen-music"
+          data-channel-trigger="music"
+          style="--x: 39%; --y: 76%; --w: 19%; --h: 28%; --depth: 1.42; --bg-size: 500% 357.1%; --bg-position: 40% 76.4%;"
+          type="button"
+        >
+          <span class="specimen-image"></span>
+          <span class="specimen-label">Music</span>
+        </button>
+
+        <button
+          aria-label="Open Game archive"
+          class="specimen specimen-game"
+          data-channel-trigger="game"
+          style="--x: 56%; --y: 78%; --w: 13%; --h: 29%; --depth: 1.05; --bg-size: 714.3% 344.8%; --bg-position: 61.6% 78.2%;"
+          type="button"
+        >
+          <span class="specimen-image"></span>
+          <span class="specimen-label">Game</span>
+        </button>
+
+        <button
+          aria-label="Open Profile archive"
+          class="specimen specimen-profile"
+          data-channel-trigger="profile"
+          style="--x: 73%; --y: 78%; --w: 16%; --h: 30%; --depth: 1.28; --bg-size: 588.2% 344.8%; --bg-position: 88.6% 79.6%;"
+          type="button"
+        >
+          <span class="specimen-image"></span>
+          <span class="specimen-label">Profile</span>
+        </button>
+
+        <aside class="curator-note" aria-live="polite">
+          <p id="noteCategory">Private index</p>
+          <h2 id="noteTitle">Objects Before Interface</h2>
+          <p id="noteCopy">
+            A quieter homepage direction built around suspended objects, editorial focus, and selective reveal.
+          </p>
+        </aside>
+      </section>
+
+      <aside class="archive-sheet" aria-label="Selected archive" aria-hidden="true">
+        <button class="sheet-close" type="button">Close</button>
+        <p id="sheetKicker">Archive</p>
+        <h2 id="sheetTitle">Object Index</h2>
+        <p id="sheetCopy">Select an object to open a focused archive layer.</p>
+        <ul id="sheetEntries" aria-label="Archive entries"></ul>
+      </aside>
+    </main>
+
+    <script src="./suspended-index-mobile-v3-editorial-theatre.js"></script>
+  </body>
+</html>

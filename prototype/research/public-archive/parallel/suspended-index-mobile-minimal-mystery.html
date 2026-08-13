@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minimal Mystery Index Prototype</title>
+    <link rel="stylesheet" href="./suspended-index-mobile-minimal-mystery.css" />
+  </head>
+  <body>
+    <main class="parallel-shell minimal-mystery" data-active="none">
+      <div class="ambient-field" aria-hidden="true">
+        <aside class="edge-panel edge-panel-left">
+          <p class="edge-kicker">Y.S.</p>
+          <p class="edge-title">PROJECT ESCAPE</p>
+          <p class="edge-meta">PERSONAL INDEX</p>
+          <span class="edge-rule"></span>
+          <p class="edge-code">AI APPLICATION BUILDER</p>
+        </aside>
+        <aside class="edge-panel edge-panel-right">
+          <p class="edge-kicker">CHANNEL</p>
+          <p class="edge-title" id="ambientActive">NONE</p>
+          <p class="edge-meta" id="ambientSignal">AWAITING INPUT</p>
+          <span class="edge-rule"></span>
+          <p class="edge-code" id="ambientMode">X 50 / Y 52 / INDEX</p>
+        </aside>
+        <div class="ambient-floor"></div>
+      </div>
+      <div class="cursor-reticle" aria-hidden="true">
+        <span class="cursor-core"></span>
+        <span class="cursor-copy">INDEX</span>
+      </div>
+      <section class="suspended-stage" aria-label="Suspended Object Index parallel prototype">
+        <div class="stage-depth" aria-hidden="true"></div>
+        <div class="reference-scene" aria-hidden="true"></div>
+        <div class="layered-scene" aria-hidden="true">
+          <span
+            class="stage-object object-fashion"
+            data-layer="fashion"
+            data-depth="1.45"
+            style="--x: 31%; --y: 35%; --w: 25%; --h: 42%; --bg-size: 400% 238.1%; --bg-position: 24.7% 24.1%;"
+          ></span>
+          <span
+            class="stage-object object-ai"
+            data-layer="ai"
+            data-depth="0.92"
+            style="--x: 55%; --y: 28%; --w: 19%; --h: 42%; --bg-size: 526.3% 238.1%; --bg-position: 56.2% 12.1%;"
+          ></span>
+          <span
+            class="stage-object object-philosophy"
+            data-layer="philosophy"
+            data-depth="1.02"
+            style="--x: 78%; --y: 32%; --w: 19%; --h: 40%; --bg-size: 526.3% 250%; --bg-position: 84.6% 20%;"
+          ></span>
+          <span
+            class="stage-object object-music"
+            data-layer="music"
+            data-depth="1.62"
+            style="--x: 42%; --y: 69%; --w: 20%; --h: 28%; --bg-size: 500% 357.1%; --bg-position: 40% 76.4%;"
+          ></span>
+          <span
+            class="stage-object object-game"
+            data-layer="game"
+            data-depth="1.18"
+            style="--x: 60%; --y: 70%; --w: 14%; --h: 29%; --bg-size: 714.3% 344.8%; --bg-position: 61.6% 78.2%;"
+          ></span>
+          <span
+            class="stage-object object-profile"
+            data-layer="profile"
+            data-depth="1.38"
+            style="--x: 82%; --y: 71%; --w: 17%; --h: 29%; --bg-size: 588.2% 344.8%; --bg-position: 88.6% 79.6%;"
+          ></span>
+        </div>
+        <div class="camera-hud" aria-hidden="true">
+          <p class="system-label">CAMERA</p>
+          <p id="cameraMode">WIDE INDEX</p>
+          <span></span>
+        </div>
+        <div class="object-field" aria-hidden="true">
+          <span class="field-line line-fashion"></span>
+          <span class="field-line line-ai"></span>
+          <span class="field-line line-philosophy"></span>
+          <span class="field-line line-music"></span>
+          <span class="field-line line-game"></span>
+          <span class="field-line line-profile"></span>
+        </div>
+        <div class="active-marker" aria-hidden="true">
+          <span></span>
+        </div>
+        <div class="light-sweep" aria-hidden="true"></div>
+        <div class="focus-vignette" aria-hidden="true"></div>
+        <div class="scan-lines" aria-hidden="true"></div>
+
+        <nav class="channel-index" aria-label="Channel index">
+          <p class="system-label">CHANNEL INDEX</p>
+          <button class="index-button" data-channel-trigger="fashion" type="button">Fashion</button>
+          <button class="index-button" data-channel-trigger="ai" type="button">AI</button>
+          <button class="index-button" data-channel-trigger="philosophy" type="button">Philosophy</button>
+          <button class="index-button" data-channel-trigger="music" type="button">Music</button>
+          <button class="index-button" data-channel-trigger="game" type="button">Game</button>
+          <button class="index-button" data-channel-trigger="profile" type="button">Profile</button>
+        </nav>
+
+        <button
+          aria-label="Open Fashion channel"
+          class="object-target target-fashion"
+          data-depth="1.18"
+          data-channel-trigger="fashion"
+          style="--x: 31%; --y: 35%; --w: 25%; --h: 42%;"
+          type="button"
+        >
+          <span class="target-node"></span>
+          <span class="target-label">Fashion</span>
+        </button>
+
+        <button
+          aria-label="Open AI channel"
+          class="object-target target-ai"
+          data-depth="0.78"
+          data-channel-trigger="ai"
+          style="--x: 55%; --y: 28%; --w: 19%; --h: 42%;"
+          type="button"
+        >
+          <span class="target-node"></span>
+          <span class="target-label">AI</span>
+        </button>
+
+        <button
+          aria-label="Open Philosophy channel"
+          class="object-target target-philosophy"
+          data-depth="0.94"
+          data-channel-trigger="philosophy"
+          style="--x: 78%; --y: 32%; --w: 19%; --h: 40%;"
+          type="button"
+        >
+          <span class="target-node"></span>
+          <span class="target-label">Philosophy</span>
+        </button>
+
+        <button
+          aria-label="Open Music channel"
+          class="object-target target-music"
+          data-depth="1.34"
+          data-channel-trigger="music"
+          style="--x: 42%; --y: 69%; --w: 20%; --h: 28%;"
+          type="button"
+        >
+          <span class="target-node"></span>
+          <span class="target-label">Music</span>
+        </button>
+
+        <button
+          aria-label="Open Game channel"
+          class="object-target target-game"
+          data-depth="1.02"
+          data-channel-trigger="game"
+          style="--x: 60%; --y: 70%; --w: 14%; --h: 29%;"
+          type="button"
+        >
+          <span class="target-node"></span>
+          <span class="target-label">Game</span>
+        </button>
+
+        <button
+          aria-label="Open Profile channel"
+          class="object-target target-profile"
+          data-depth="1.22"
+          data-channel-trigger="profile"
+          style="--x: 82%; --y: 71%; --w: 17%; --h: 29%;"
+          type="button"
+        >
+          <span class="target-node"></span>
+          <span class="target-label">Profile</span>
+        </button>
+
+        <aside class="readout" aria-live="polite">
+          <p class="system-label">ACTIVE OBJECT</p>
+          <h1 id="readoutTitle">Object Index Atelier</h1>
+          <p id="readoutSignal">Enter a suspended channel.</p>
+          <p class="coordinate-line" id="coordinateLine">INDEX</p>
+          <dl>
+            <div>
+              <dt>State</dt>
+              <dd id="readoutState">Awaiting signal</dd>
+            </div>
+            <div>
+              <dt>Input</dt>
+              <dd>Explore</dd>
+            </div>
+          </dl>
+        </aside>
+
+        <section class="channel-layer" aria-label="Channel archive layer" aria-hidden="true">
+          <button class="return-button" type="button">Return</button>
+          <p class="system-label" id="layerKicker">Channel</p>
+          <h2 id="layerTitle">Object Index</h2>
+          <p id="layerCopy">
+            A quiet entry point.
+          </p>
+          <ul id="layerEntries" aria-label="Channel entries"></ul>
+        </section>
+      </section>
+    </main>
+
+    <script src="./suspended-index-mobile-minimal-mystery.js"></script>
+  </body>
+</html>

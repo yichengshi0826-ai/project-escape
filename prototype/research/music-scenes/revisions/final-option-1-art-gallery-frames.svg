@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1487" height="1058" viewBox="0 0 1487 1058">
+<defs>
+  <filter id="softShadow" x="-35%" y="-35%" width="170%" height="170%"><feDropShadow dx="0" dy="16" stdDeviation="10" flood-color="#08030a" flood-opacity=".38"/></filter>
+  <filter id="wallShadow" x="-25%" y="-25%" width="150%" height="150%"><feDropShadow dx="6" dy="10" stdDeviation="6" flood-color="#110915" flood-opacity=".35"/></filter>
+  <linearGradient id="walnut" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9a6238"/><stop offset=".42" stop-color="#5b321d"/><stop offset="1" stop-color="#c58b55"/></linearGradient>
+  <linearGradient id="agedBrass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e1c16a"/><stop offset=".45" stop-color="#9f7631"/><stop offset="1" stop-color="#f0d996"/></linearGradient>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8eb"/><stop offset=".7" stop-color="#e7d8c5"/><stop offset="1" stop-color="#d1bea8"/></linearGradient>
+  <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5eadb"/><stop offset="1" stop-color="#ceb9a0"/></linearGradient>
+  <linearGradient id="creamWood" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0d4"/><stop offset=".45" stop-color="#e0c19b"/><stop offset="1" stop-color="#93633b"/></linearGradient>
+  <radialGradient id="paperSpot" cx="35%" cy="25%" r="80%"><stop offset="0" stop-color="#fff7e9"/><stop offset="1" stop-color="#d8c4aa"/></radialGradient>
+</defs>
+<image href="option-1-base.png" x="0" y="0" width="1487" height="1058"/>
+<!-- soften the chrome wall into a plaster gallery wall -->
+<path d="M858 82 L1465 30 L1487 620 L846 602 Z" fill="#4d2d50" opacity=".18"/>
+<g transform="translate(884 116) rotate(-2)" filter="url(#wallShadow)">
+  <rect x="0" y="0" width="142" height="132" rx="4" fill="url(#walnut)" stroke="#27170e" stroke-width="2"/>
+  <rect x="12" y="12" width="118" height="108" rx="2" fill="#e9ddca" stroke="#ab946c" stroke-width="2"/>
+  <rect x="28" y="28" width="86" height="76" rx="1" fill="url(#canvas)" opacity=".95"/>
+  <line x1="18" y1="18" x2="124" y2="18" stroke="#d7bb7b" stroke-width="2" opacity=".7"/>
+</g>
+<g transform="translate(1084 86) rotate(1)" filter="url(#wallShadow)">
+  <rect x="0" y="0" width="176" height="248" rx="4" fill="url(#agedBrass)" stroke="#27170e" stroke-width="2"/>
+  <rect x="12" y="12" width="152" height="224" rx="2" fill="#e9ddca" stroke="#ab946c" stroke-width="2"/>
+  <rect x="28" y="28" width="120" height="192" rx="1" fill="url(#canvas)" opacity=".95"/>
+  <line x1="18" y1="18" x2="158" y2="18" stroke="#d7bb7b" stroke-width="2" opacity=".7"/>
+</g>
+<g transform="translate(1285 126) rotate(3)" filter="url(#wallShadow)">
+  <rect x="0" y="0" width="138" height="130" rx="4" fill="url(#walnut)" stroke="#27170e" stroke-width="2"/>
+  <rect x="12" y="12" width="114" height="106" rx="2" fill="#e9ddca" stroke="#ab946c" stroke-width="2"/>
+  <rect x="28" y="28" width="82" height="74" rx="1" fill="url(#canvas)" opacity=".95"/>
+  <line x1="18" y1="18" x2="120" y2="18" stroke="#d7bb7b" stroke-width="2" opacity=".7"/>
+</g>
+<g transform="translate(920 300) rotate(-2)" filter="url(#wallShadow)">
+  <rect x="0" y="0" width="132" height="122" rx="4" fill="url(#agedBrass)" stroke="#27170e" stroke-width="2"/>
+  <rect x="12" y="12" width="108" height="98" rx="2" fill="#e9ddca" stroke="#ab946c" stroke-width="2"/>
+  <rect x="28" y="28" width="76" height="66" rx="1" fill="url(#canvas)" opacity=".95"/>
+  <line x1="18" y1="18" x2="114" y2="18" stroke="#d7bb7b" stroke-width="2" opacity=".7"/>
+</g>
+<g transform="translate(1264 334) rotate(2)" filter="url(#wallShadow)">
+  <rect x="0" y="0" width="176" height="104" rx="4" fill="url(#walnut)" stroke="#27170e" stroke-width="2"/>
+  <rect x="12" y="12" width="152" height="80" rx="2" fill="#e9ddca" stroke="#ab946c" stroke-width="2"/>
+  <rect x="28" y="28" width="120" height="48" rx="1" fill="url(#canvas)" opacity=".95"/>
+  <line x1="18" y1="18" x2="158" y2="18" stroke="#d7bb7b" stroke-width="2" opacity=".7"/>
+</g>
+<!-- artful lower cabinet and album area -->
+<g id="artful-album-zone">
+  <path d="M585 638 C708 604 820 640 945 618 C1096 592 1240 624 1374 594 L1418 800 C1268 850 1122 794 954 842 C808 884 674 826 548 866 Z" fill="url(#creamWood)" opacity=".88" filter="url(#softShadow)"/>
+  <path d="M620 668 C760 642 902 662 1052 644 C1178 628 1290 642 1374 620 L1390 685 C1254 710 1122 694 982 722 C846 748 724 720 604 742 Z" fill="#fff1d7" opacity=".38"/>
+  <g transform="translate(632 722) rotate(-8)" filter="url(#softShadow)">
+  <path d="M0 0 L230 10 L222 86 L-16 78 Z" fill="#ead9bf" stroke="#8a6338" stroke-width="3"/>
+  <rect x="22" y="20" width="172" height="48" rx="3" fill="#b6a38b" opacity=".45"/>
+  <circle cx="196" cy="43.0" r="8" fill="#b28a43" stroke="#5b351f" stroke-width="2"/>
+</g>
+  <g transform="translate(910 758) rotate(6)" filter="url(#softShadow)">
+  <path d="M0 0 L250 10 L242 92 L-16 84 Z" fill="#ead9bf" stroke="#8a6338" stroke-width="3"/>
+  <rect x="22" y="20" width="192" height="54" rx="3" fill="#b6a38b" opacity=".45"/>
+  <circle cx="216" cy="46.0" r="8" fill="#b28a43" stroke="#5b351f" stroke-width="2"/>
+</g>
+  <g transform="translate(1224 810) rotate(-10)" filter="url(#softShadow)">
+  <path d="M0 0 L210 -18 L224 96 L10 116 Z" fill="url(#walnut)" stroke="#3c2415" stroke-width="3" opacity=".96"/>
+  <path d="M20 18 L192 4 L200 78 L28 96 Z" fill="#20131b" opacity=".28"/>
+  <line x1="28" y1="12" x2="36" y2="96" stroke="#c6a35e" stroke-width="4" opacity=".75"/>
+  <line x1="176" y1="2" x2="190" y2="74" stroke="#c6a35e" stroke-width="4" opacity=".75"/>
+</g>
+  <g transform="translate(712 638) rotate(-10)" filter="url(#softShadow)">
+  <rect x="-64.0" y="-64.0" width="128" height="128" rx="5" fill="url(#walnut)" stroke="#6b3f25" stroke-width="3"/>
+  <rect x="-51.0" y="-51.0" width="102" height="102" rx="2" fill="#eadfcb" stroke="#bca47a" stroke-width="2"/>
+  <rect x="-38.0" y="-38.0" width="76" height="76" rx="1" fill="url(#paper)"/>
+  <circle cx="-40.0" cy="-40.0" r="4" fill="#b28a43" opacity=".9"/>
+  <circle cx="40.0" cy="-40.0" r="4" fill="#b28a43" opacity=".9"/>
+</g>
+  <g transform="translate(850 682) rotate(5)" filter="url(#softShadow)">
+  <rect x="-70.0" y="-70.0" width="140" height="140" rx="5" fill="url(#agedBrass)" stroke="#b28a43" stroke-width="3"/>
+  <rect x="-57.0" y="-57.0" width="114" height="114" rx="2" fill="#eadfcb" stroke="#bca47a" stroke-width="2"/>
+  <rect x="-44.0" y="-44.0" width="88" height="88" rx="1" fill="url(#paper)"/>
+  <circle cx="-46.0" cy="-46.0" r="4" fill="#b28a43" opacity=".9"/>
+  <circle cx="46.0" cy="-46.0" r="4" fill="#b28a43" opacity=".9"/>
+</g>
+  <g transform="translate(1010 646) rotate(-4)" filter="url(#softShadow)">
+  <rect x="-67.0" y="-67.0" width="134" height="134" rx="5" fill="url(#walnut)" stroke="#6b3f25" stroke-width="3"/>
+  <rect x="-54.0" y="-54.0" width="108" height="108" rx="2" fill="#eadfcb" stroke="#bca47a" stroke-width="2"/>
+  <rect x="-41.0" y="-41.0" width="82" height="82" rx="1" fill="url(#paper)"/>
+  <circle cx="-43.0" cy="-43.0" r="4" fill="#b28a43" opacity=".9"/>
+  <circle cx="43.0" cy="-43.0" r="4" fill="#b28a43" opacity=".9"/>
+</g>
+  <g transform="translate(1162 704) rotate(8)" filter="url(#softShadow)">
+  <rect x="-72.0" y="-72.0" width="144" height="144" rx="5" fill="url(#agedBrass)" stroke="#b28a43" stroke-width="3"/>
+  <rect x="-59.0" y="-59.0" width="118" height="118" rx="2" fill="#eadfcb" stroke="#bca47a" stroke-width="2"/>
+  <rect x="-46.0" y="-46.0" width="92" height="92" rx="1" fill="url(#paper)"/>
+  <circle cx="-48.0" cy="-48.0" r="4" fill="#b28a43" opacity=".9"/>
+  <circle cx="48.0" cy="-48.0" r="4" fill="#b28a43" opacity=".9"/>
+</g>
+  <g transform="translate(1304 650) rotate(-14)" filter="url(#softShadow)">
+  <rect x="-60.0" y="-60.0" width="120" height="120" rx="5" fill="url(#walnut)" stroke="#6b3f25" stroke-width="3"/>
+  <rect x="-47.0" y="-47.0" width="94" height="94" rx="2" fill="#eadfcb" stroke="#bca47a" stroke-width="2"/>
+  <rect x="-34.0" y="-34.0" width="68" height="68" rx="1" fill="url(#paper)"/>
+  <circle cx="-36.0" cy="-36.0" r="4" fill="#b28a43" opacity=".9"/>
+  <circle cx="36.0" cy="-36.0" r="4" fill="#b28a43" opacity=".9"/>
+</g>
+  <g transform="translate(988 818) rotate(4)" filter="url(#softShadow)">
+  <rect x="-54.0" y="-54.0" width="108" height="108" rx="5" fill="url(#agedBrass)" stroke="#b28a43" stroke-width="3"/>
+  <rect x="-41.0" y="-41.0" width="82" height="82" rx="2" fill="#eadfcb" stroke="#bca47a" stroke-width="2"/>
+  <rect x="-28.0" y="-28.0" width="56" height="56" rx="1" fill="url(#paper)"/>
+  <circle cx="-30.0" cy="-30.0" r="4" fill="#b28a43" opacity=".9"/>
+  <circle cx="30.0" cy="-30.0" r="4" fill="#b28a43" opacity=".9"/>
+</g>
+  <g transform="translate(1326 846) rotate(-6)" filter="url(#softShadow)">
+  <rect x="-46.0" y="-46.0" width="92" height="92" rx="5" fill="url(#walnut)" stroke="#6b3f25" stroke-width="3"/>
+  <rect x="-33.0" y="-33.0" width="66" height="66" rx="2" fill="#eadfcb" stroke="#bca47a" stroke-width="2"/>
+  <rect x="-20.0" y="-20.0" width="40" height="40" rx="1" fill="url(#paper)"/>
+  <circle cx="-22.0" cy="-22.0" r="4" fill="#b28a43" opacity=".9"/>
+  <circle cx="22.0" cy="-22.0" r="4" fill="#b28a43" opacity=".9"/>
+</g>
+  <g transform="translate(618 568) rotate(-14)" filter="url(#softShadow)">
+    <rect x="-54" y="-54" width="108" height="108" rx="5" fill="#171018" stroke="#6b3f25" stroke-width="8"/>
+    <rect x="-36" y="-36" width="72" height="72" rx="2" fill="url(#paperSpot)"/>
+    <ellipse cx="0" cy="0" rx="70" ry="18" fill="none" stroke="#c6a35e" stroke-width="4" transform="rotate(-18)"/>
+  </g>
+  <g transform="translate(1124 574) rotate(10)" filter="url(#softShadow)">
+    <rect x="-58" y="-48" width="116" height="96" rx="5" fill="#171018" stroke="#9a6238" stroke-width="8"/>
+    <rect x="-38" y="-30" width="76" height="60" rx="2" fill="url(#canvas)"/>
+    <ellipse cx="0" cy="0" rx="72" ry="17" fill="none" stroke="#d9be73" stroke-width="4" transform="rotate(-15)"/>
+  </g>
+  <g transform="translate(760 826)" filter="url(#softShadow)">
+    <rect x="-112" y="-18" width="224" height="42" rx="12" fill="#6b3f25" opacity=".9"/>
+    <rect x="-96" y="-78" width="84" height="84" rx="4" fill="url(#paper)" stroke="#6b3f25" stroke-width="7" transform="rotate(-8)"/>
+    <rect x="18" y="-94" width="92" height="92" rx="4" fill="url(#paper)" stroke="#b28a43" stroke-width="7" transform="rotate(9)"/>
+  </g>
+  <circle cx="588" cy="706" r="14" fill="#b28a43" stroke="#fff0c5" stroke-width="4" filter="url(#softShadow)"/>
+  <circle cx="1188" cy="604" r="12" fill="#8f5f35" stroke="#fff0c5" stroke-width="3" filter="url(#softShadow)"/>
+  <rect x="660" y="602" width="64" height="18" rx="3" fill="#cdb17b" opacity=".75" transform="rotate(-10 660 602)"/>
+  <rect x="1032" y="596" width="76" height="16" rx="3" fill="#cdb17b" opacity=".7" transform="rotate(5 1032 596)"/>
+</g>
+</svg>

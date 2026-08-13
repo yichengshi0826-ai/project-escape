@@ -27,6 +27,13 @@ pnpm-debug.log*
 # Local editor state
 .idea/
 .vscode/
+.playwright-cli/
+
+# Local agent and generated work
+tmp/
+prototype/tmp/
+**/__pycache__/
+*.py[cod]
 
 # Prototype QA artifacts
 prototype/qa-*.png

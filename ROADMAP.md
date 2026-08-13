@@ -2,6 +2,10 @@
 
 This roadmap is intentionally small. It should help the project move forward without pretending that the final product is already known.
 
+## Current Focus: V1 Freeze
+
+The near-term priority is to ship a stable personal-site slice, not to keep expanding visual experiments. See `V1_FREEZE.md` for the active scope, cuts, demo path, and one-week execution plan.
+
 ## Phase 0: Repository Foundation
 
 Status: in progress

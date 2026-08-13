@@ -1,0 +1,151 @@
+:root {
+  color: #f4f0e8;
+  background: #030303;
+  font-family:
+    "SFMono-Regular",
+    Consolas,
+    "Liberation Mono",
+    monospace;
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-width: 320px;
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 50% 92%, rgba(244, 240, 232, 0.07), transparent 34vw),
+    #030303;
+}
+
+button {
+  border: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.preview-shell {
+  position: relative;
+  display: grid;
+  width: 100vw;
+  height: 100vh;
+  min-height: 100vh;
+  place-items: center;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.preview-shell::before {
+  position: absolute;
+  inset: -10vmax;
+  z-index: 0;
+  background:
+    radial-gradient(circle at 18% 78%, rgba(244, 240, 232, 0.2), transparent 22%),
+    radial-gradient(circle at 80% 72%, rgba(244, 240, 232, 0.12), transparent 24%),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.34), rgba(0, 0, 0, 0.03) 50%, rgba(0, 0, 0, 0.34)),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.36), transparent 38%, rgba(0, 0, 0, 0.38)),
+    url("./darkroom-stage-creative-15-original-music-readable-rick.png") center 50% / cover no-repeat,
+    #030303;
+  content: "";
+  filter: blur(10px) brightness(0.82) contrast(1.18) saturate(0.62);
+  opacity: 0.98;
+  transform: scale(1.08);
+}
+
+.preview-shell::after {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.22), transparent 15%, transparent 85%, rgba(0, 0, 0, 0.22)),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.12), transparent 22%, rgba(0, 0, 0, 0.14));
+  content: "";
+  pointer-events: none;
+}
+
+.direction-image {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 50%;
+  user-select: none;
+}
+
+.preview-page.is-frame .direction-image {
+  object-fit: contain;
+  object-position: center;
+}
+
+.preview-page.is-frame .preview-shell::before {
+  opacity: 0.42;
+}
+
+.preview-toolbar {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 3;
+  display: inline-flex;
+  gap: 1px;
+  overflow: hidden;
+  border: 1px solid rgba(244, 240, 232, 0.22);
+  background: rgba(0, 0, 0, 0.44);
+  opacity: 0.28;
+  transition:
+    opacity 180ms ease,
+    border-color 180ms ease;
+  backdrop-filter: blur(12px);
+}
+
+.preview-toolbar:hover,
+.preview-toolbar:focus-within {
+  border-color: rgba(244, 240, 232, 0.42);
+  opacity: 1;
+}
+
+.preview-toolbar button {
+  min-width: 48px;
+  min-height: 32px;
+  padding: 0 12px;
+  background: transparent;
+  color: rgba(244, 240, 232, 0.52);
+  cursor: pointer;
+  font-size: 10px;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.preview-toolbar button[aria-pressed="true"],
+.preview-toolbar button.is-active {
+  background: rgba(244, 240, 232, 0.13);
+  color: #f8f5ef;
+}
+
+.preview-toolbar button:focus-visible {
+  outline: 1px solid rgba(244, 240, 232, 0.82);
+  outline-offset: -3px;
+}
+
+@media (max-width: 760px) {
+  .preview-toolbar {
+    right: 12px;
+    bottom: 12px;
+  }
+}

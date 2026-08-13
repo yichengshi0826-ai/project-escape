@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "basePath": "/assets/music-slots/",
+  "slots": {
+    "album-slot-01": {
+      "label": "Yeezus",
+      "kind": "album-cover",
+      "fit": "cover",
+      "displayAspect": 1,
+      "sourceAspect": 1,
+      "recommendedPixels": {
+        "width": 1600,
+        "height": 1600
+      },
+      "surfaces": [
+        "cabinet_frame_left_slot_art"
+      ],
+      "image": ""
+    },
+    "album-slot-02": {
+      "label": "Die Lit",
+      "kind": "album-cover",
+      "fit": "cover",
+      "displayAspect": 1,
+      "sourceAspect": 1,
+      "recommendedPixels": {
+        "width": 1600,
+        "height": 1600
+      },
+      "surfaces": [
+        "cabinet_frame_front_slot_art"
+      ],
+      "image": ""
+    },
+    "album-slot-03": {
+      "label": "Whole Lotta Red",
+      "kind": "album-cover",
+      "fit": "cover",
+      "displayAspect": 1,
+      "sourceAspect": 1,
+      "recommendedPixels": {
+        "width": 1600,
+        "height": 1600
+      },
+      "surfaces": [
+        "loose_album_stack_slot_art"
+      ],
+      "image": ""
+    },
+    "album-slot-04": {
+      "label": "Pink Tape",
+      "kind": "album-cover",
+      "fit": "cover",
+      "displayAspect": 1,
+      "sourceAspect": 1,
+      "recommendedPixels": {
+        "width": 1600,
+        "height": 1600
+      },
+      "surfaces": [
+        "small_round_table_frame_slot_art"
+      ],
+      "image": ""
+    },
+    "album-slot-05": {
+      "label": "Luv Is Rage 2",
+      "kind": "album-cover",
+      "fit": "cover",
+      "displayAspect": 1,
+      "sourceAspect": 1,
+      "recommendedPixels": {
+        "width": 1600,
+        "height": 1600
+      },
+      "surfaces": [
+        "crate_frame_right_slot_art"
+      ],
+      "image": ""
+    },
+    "album-slot-06": {
+      "label": "Donda",
+      "kind": "album-cover",
+      "fit": "cover",
+      "displayAspect": 1,
+      "sourceAspect": 1,
+      "recommendedPixels": {
+        "width": 1600,
+        "height": 1600
+      },
+      "surfaces": [
+        "record_crate_3_album_slot_art"
+      ],
+      "image": ""
+    },
+    "poster-slot-01": {
+      "label": "Pink Star Map",
+      "kind": "poster",
+      "fit": "cover",
+      "displayAspect": 0.667,
+      "sourceAspect": 0.667,
+      "recommendedPixels": {
+        "width": 1200,
+        "height": 1800
+      },
+      "surfaces": [
+        "wall_frame_tall_gold_slot_art"
+      ],
+      "image": ""
+    },
+    "poster-slot-02": {
+      "label": "Red Night Flyer",
+      "kind": "poster",
+      "fit": "cover",
+      "displayAspect": 0.667,
+      "sourceAspect": 0.667,
+      "recommendedPixels": {
+        "width": 1200,
+        "height": 1800
+      },
+      "surfaces": [
+        "wall_frame_tall_dark_slot_art"
+      ],
+      "image": ""
+    },
+    "poster-slot-03": {
+      "label": "Black Field Note",
+      "kind": "poster",
+      "fit": "cover",
+      "displayAspect": 1.5,
+      "sourceAspect": 1.5,
+      "recommendedPixels": {
+        "width": 1800,
+        "height": 1200
+      },
+      "surfaces": [
+        "wall_frame_right_wide_slot_art"
+      ],
+      "image": ""
+    }
+  }
+}

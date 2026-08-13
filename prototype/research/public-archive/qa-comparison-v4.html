@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Object Index QA v4</title>
+    <style>
+      :root {
+        color: #f5f2ea;
+        background: #080808;
+        font-family:
+          "SFMono-Regular",
+          Consolas,
+          "Liberation Mono",
+          monospace;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 18px;
+        background: #080808;
+      }
+
+      .comparison {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+      }
+
+      .panel {
+        min-width: 0;
+      }
+
+      .panel h1 {
+        margin: 0 0 10px;
+        color: rgba(245, 242, 234, 0.75);
+        font-size: 12px;
+        font-weight: 400;
+        letter-spacing: 0;
+        text-transform: uppercase;
+      }
+
+      img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border: 1px solid rgba(245, 242, 234, 0.24);
+        background: #111;
+      }
+
+      .interaction {
+        margin-top: 18px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="comparison" aria-label="Source and implementation comparison">
+        <div class="panel">
+          <h1>Source visual / object-index-atelier-v4.png</h1>
+          <img src="/qa/source-v4.png" alt="Source visual v4" />
+        </div>
+        <div class="panel">
+          <h1>Implementation / 1491 x 1055 browser capture</h1>
+          <img src="/qa/implementation-v4-1491.png" alt="Implementation capture v4" />
+        </div>
+      </section>
+      <section class="panel interaction" aria-label="Game interaction evidence">
+        <h1>Interaction evidence / GAME channel open</h1>
+        <img src="/qa/game-open-v4.png" alt="Game channel open state" />
+      </section>
+    </main>
+  </body>
+</html>

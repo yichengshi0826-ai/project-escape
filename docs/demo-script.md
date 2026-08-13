@@ -30,6 +30,7 @@ Add these points if there is more time:
 
 - Walk through the roadmap phases.
 - Show one changelog entry and explain how progress is tracked.
+- Open the AI channel as a Sealed Method Dossier: one tactile archive object and four quiet tabs reveal Prompt, Constraint, Output, and Review, with subtle spatial response and keyboard navigation instead of a text-heavy case-study layout.
 - Mention one tradeoff from the current prototype.
 - Describe the next playable milestone.
 - Invite technical questions about implementation choices.
@@ -43,4 +44,3 @@ Use this repository to evaluate:
 - engineering hygiene and documentation habits
 - practical use of AI tools in a development workflow
 - honesty about current status and open questions
-

@@ -6,13 +6,19 @@
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "vite build",
-    "preview": "vite preview --host 127.0.0.1"
+    "preview": "vite preview --host 127.0.0.1",
+    "qa:music-runtime": "node tools/qa_music_runtime.mjs",
+    "qa:music-slot-art-runtime": "MUSIC_QA_INJECT_SLOT_ART=1 node tools/qa_music_runtime.mjs",
+    "validate:music-scene": "python3 tools/validate_music_scene.py",
+    "validate:music-slots": "python3 tools/validate_music_slots.py",
+    "validate:public-runtime": "python3 tools/validate_public_runtime_assets.py",
+    "verify:music": "npm run validate:music-scene && npm run validate:music-slots && python3 tools/validate_public_runtime_assets.py --public-only && node --check tools/qa_music_runtime.mjs && npm run build && npm run validate:public-runtime && npm run qa:music-runtime && npm run qa:music-slot-art-runtime"
   },
   "dependencies": {
     "@vitejs/plugin-react": "5.0.4",
-    "vite": "6.4.2",
     "react": "19.2.0",
-    "react-dom": "19.2.0"
-  },
-  "devDependencies": {}
+    "react-dom": "19.2.0",
+    "three": "^0.184.0",
+    "vite": "6.4.2"
+  }
 }

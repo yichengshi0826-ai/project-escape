@@ -25,7 +25,7 @@ This is an early-stage repository setup.
 - Personal site prototype work exists under `prototype/`.
 - Game prototype direction is not finalized yet.
 - Root documentation now defines the repo structure, roadmap, development log format, and demo script.
-- The next useful milestone is a clean personal-site slice that can be opened, explained, and iterated on.
+- The active milestone is the V1 freeze: a clean personal-site slice that can be opened, explained, and iterated on without expanding into new high-risk experiments.
 
 ## Repository Structure
 
@@ -33,6 +33,7 @@ This is an early-stage repository setup.
 .
 ├── README.md
 ├── ROADMAP.md
+├── V1_FREEZE.md
 ├── CHANGELOG.md
 ├── AGENTS.md
 ├── docs/
@@ -76,6 +77,10 @@ The intended end state is a small but credible portfolio system:
 - a GitHub history that shows steady iteration from zero to one
 - documentation that helps a reviewer understand how I think and build
 
+## Current Milestone
+
+The current execution boundary is documented in [V1 Freeze](V1_FREEZE.md). It defines what must ship, what is cut from V1, the intended demo path, and the one-week stabilization plan.
+
 ## Quick Start
 
 The existing frontend prototype is under `prototype/`.
@@ -86,4 +91,24 @@ npm install
 npm run dev
 ```
 
-More setup details will be added as the architecture stabilizes.
+Useful prototype checks:
+
+```bash
+npm run verify:music
+npm run validate:music-scene
+npm run validate:music-slots
+npm run validate:public-runtime
+npm run build
+npm run qa:music-runtime
+```
+
+`verify:music` is the preferred release check for the `/music` world. It validates the GLB focus bindings, album/poster replacement slots, public runtime assets, QA script syntax, production build output, static route fallback files, and the full browser runtime flow.
+`validate:music-scene` checks the `/music` focus targets for the 6 album slots, 3 poster slots, and 9 main 3D room objects.
+`validate:music-slots` checks both the public album/poster manifest and the GLB `_slot_art` surfaces that receive those images.
+`validate:public-runtime` checks that deploy-only runtime assets and direct-route fallback files are present while non-runtime research folders stay out of `public` and `dist`.
+When real artwork has been imported, run `python3 tools/validate_music_slots.py --require-filled` from `prototype/` to verify that every public album/poster slot has an image configured.
+After `npm run build`, `qa:music-runtime` starts a local production preview and uses system Chrome to verify homepage Music click-through, `/music` loading, Return Index navigation, all 18 targets, projected hotspots, direct canvas 3D hitbox selection for all 18 album/poster/object targets, drag/wheel camera inspection, selection-stage activation, a dedicated Floating Bear capture, direct mobile projected-hotspot tapping, and a mobile `390 x 844` smoke check.
+
+Music artwork import notes live in [docs/music-artwork-import.md](docs/music-artwork-import.md).
+
+Deploy the built prototype from `prototype/dist` after `npm run verify:music` passes. The app includes static-host fallbacks for direct routes such as `/music`; if using Vercel from source, set `prototype/` as the project root so `vercel.json` is picked up.
